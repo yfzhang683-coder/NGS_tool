@@ -1,0 +1,4 @@
+app.log
+.gitignore
+__pycache__/
+app_streamlit.log

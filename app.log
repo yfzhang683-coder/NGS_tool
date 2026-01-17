@@ -1,0 +1,29 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "/home/zhutong/NGS_tool/./gradio_app.py", line 1, in <module>
+    import gradio as gr
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/__init__.py", line 3, in <module>
+    import gradio._simple_templates
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/_simple_templates/__init__.py", line 1, in <module>
+    from .simpledropdown import SimpleDropdown
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/_simple_templates/simpledropdown.py", line 6, in <module>
+    from gradio.components.base import Component, FormComponent
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/components/__init__.py", line 1, in <module>
+    from gradio.components.annotated_image import AnnotatedImage
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/components/annotated_image.py", line 14, in <module>
+    from gradio.components.base import Component
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/components/base.py", line 20, in <module>
+    from gradio.blocks import Block, BlockContext
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/blocks.py", line 39, in <module>
+    from gradio import (
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/networking.py", line 15, in <module>
+    from gradio.routes import App  # HACK: to avoid circular import # noqa: F401
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/routes.py", line 69, in <module>
+    from gradio import ranged_response, route_utils, utils, wasm_utils
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/route_utils.py", line 53, in <module>
+    from gradio.helpers import EventData
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/helpers.py", line 26, in <module>
+    from gradio import components, oauth, processing_utils, routes, utils, wasm_utils
+  File "/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/gradio/oauth.py", line 13, in <module>
+    from huggingface_hub import HfFolder, whoami
+ImportError: cannot import name 'HfFolder' from 'huggingface_hub' (/home/zhutong/miniconda3/envs/ngs-analysis/lib/python3.9/site-packages/huggingface_hub/__init__.py)

@@ -1,0 +1,15 @@
+name: ngs-analysis
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.9
+  - pandas
+  - biopython
+  - seqkit
+  - pip
+  - pip:
+    - streamlit
+    - gradio
+    - tqdm
